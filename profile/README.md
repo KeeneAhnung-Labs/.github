@@ -17,10 +17,10 @@ standard (FIPS 203), and the usual recommendation, which Germany's BSI also make
 is to combine it with a classical algorithm ("hybrid") rather than replace RSA or
 ECC outright. Some of the products already have part of this in place.
 
-Where the products stand: KryptXberg has the ML-KEM-768 primitive (gated, off by
-default) and the hybrid profiles defined; KryptoKumpel declares the hybrid profiles;
-OpenSchild reserves the hybrid X25519+ML-KEM-768 upgrade; PostFritze is classical
-for now. Each README says exactly which part is in place.
+Where the products stand: OpenSchild encrypts file keys with hybrid
+X25519+ML-KEM-1024; PostFritze offers hybrid X25519MLKEM768 key exchange on TLS 1.3;
+KryptXberg has a standalone ML-KEM-768 key-wrap primitive, not yet wired into any
+protocol; KryptoKumpel only names the profiles.
 
 ## The KeeneAhnung Labs ecosystem
 
@@ -31,3 +31,4 @@ for now. Each README says exactly which part is in place.
 | 🛡️ | **OpenSchild** | Secure communications and collaboration |
 | 📮 | **PostFritze** | Open-source mail infrastructure |
 | 🏭 | **Werk030** | Software factory: agents do the work, people approve |
+| ⚡ | **StromHafen** | Vendor-neutral energy and storage gateway |
